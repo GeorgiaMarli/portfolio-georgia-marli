@@ -1,0 +1,82 @@
+{
+  "seo": {
+    "home_title": "Georgia Marli - Full-Stack Developer",
+    "home_description": "Full-Stack Developer creating fast, modern, and automated portfolios to boost your online presence.",
+    "about_title": "About Me | Georgia Marli",
+    "about_description": "Discover my journey as a Full-Stack Developer, my skills in React, Node, Java, Python, and my focus on automation.",
+    "services_title": "Services | Georgia Marli",
+    "services_description": "I offer portfolio creation, landing page development, and deploy automation (CI/CD) to accelerate your project.",
+    "contact_title": "Contact | Georgia Marli",
+    "contact_description": "Let's talk about your project? Get in touch for a quote."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm Georgia Marli!",
+    "title": "Full-Stack Developer",
+    "subtitle": "I turn your ideas into amazing digital portfolios with speed, automation, and a human touch.",
+    "cta": "Let's Talk"
+  },
+  "about": {
+    "title": "A little about me",
+    "intro": "I am a Full-Stack Developer passionate about creating tech solutions that are not only functional but also fun and accessible. My mission is to help people and businesses build a remarkable online presence.",
+    "journey_title": "My Journey",
+    "journey_text": "Currently, I'm a student of Analysis and Systems Development, diving deep into the tech universe. With a solid background in web and mobile development, my focus is on delivering projects with excellence, using modern practices like continuous integration and deployment (CI/CD) to ensure agility and quality.",
+    "skills_title": "My Toolkit",
+    "skills": [
+      { "key": "react", "name": "React" },
+      { "key": "node", "name": "Node.js" },
+      { "key": "javascript", "name": "JavaScript" },
+      { "key": "java", "name": "Java" },
+      { "key": "python", "name": "Python" },
+      { "key": "sql", "name": "SQL" },
+      { "key": "mongodb", "name": "MongoDB" },
+      { "key": "html", "name": "HTML5" },
+      { "key": "css", "name": "CSS3" },
+      { "key": "tailwind", "name": "Tailwind CSS" },
+      { "key": "android", "name": "Android" },
+      { "key": "git", "name": "Git" }
+    ]
+  },
+  "services": {
+    "title": "What I do",
+    "subtitle": "My focus is to build your showcase in the digital world.",
+    "cards": [
+      {
+        "title": "Portfolio Creation",
+        "description": "I develop custom, responsive, and SEO-optimized portfolio websites to highlight your work and attract clients.",
+        "icon": "Brush"
+      },
+      {
+        "title": "High-Conversion Landing Pages",
+        "description": "I create landing pages focused on capturing leads and presenting your product or service in the most attractive way.",
+        "icon": "Target"
+      },
+      {
+        "title": "Deploy Automation (CI/CD)",
+        "description": "My differential: I set up continuous integration pipelines so your site is updated automatically, quickly, and securely.",
+        "icon": "Rocket"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have a project in mind or just want to chat? Send me a message!",
+    "form": {
+      "name": "Your name",
+      "email": "Your e-mail",
+      "message": "Your message",
+      "send": "Send Message",
+      "whatsapp_label": "Or if you prefer, text me on WhatsApp:",
+      "success": "Message sent successfully! I will reply soon.",
+      "error": "An error occurred while sending. Please try again."
+    }
+  },
+  "footer": {
+    "text": "Made with 💖 by Georgia Marli. All rights reserved."
+  }
+}

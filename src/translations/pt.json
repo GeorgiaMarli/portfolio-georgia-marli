@@ -1,0 +1,82 @@
+{
+  "seo": {
+    "home_title": "Georgia Marli - Desenvolvedora Full-Stack",
+    "home_description": "Desenvolvedora Full-Stack criando portfólios rápidos, modernos e automatizados para impulsionar sua presença online.",
+    "about_title": "Sobre Mim | Georgia Marli",
+    "about_description": "Conheça minha jornada como Desenvolvedora Full-Stack, minhas habilidades em React, Node, Java, Python e meu foco em automação.",
+    "services_title": "Serviços | Georgia Marli",
+    "services_description": "Ofereço criação de portfólios, desenvolvimento de landing pages e automação de deploy (CI/CD) para acelerar seu projeto.",
+    "contact_title": "Contato | Georgia Marli",
+    "contact_description": "Vamos conversar sobre seu projeto? Entre em contato para um orçamento."
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "services": "Serviços",
+    "contact": "Contato"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou a Georgia Marli!",
+    "title": "Desenvolvedora Full-Stack",
+    "subtitle": "Transformo suas ideias em portfólios digitais incríveis com rapidez, automação e um toque humano.",
+    "cta": "Vamos Conversar"
+  },
+  "about": {
+    "title": "Um pouco sobre mim",
+    "intro": "Sou uma Desenvolvedora Full-Stack apaixonada por criar soluções tecnológicas que sejam não apenas funcionais, mas também divertidas e acessíveis. Minha missão é ajudar pessoas e empresas a construir uma presença online marcante.",
+    "journey_title": "Minha Jornada",
+    "journey_text": "Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas, mergulhando fundo no universo da tecnologia. Com um background sólido em desenvolvimento web e mobile, meu foco é entregar projetos com excelência, aplicando práticas modernas como integração e deploy contínuo (CI/CD) para garantir agilidade e qualidade.",
+    "skills_title": "Minhas Ferramentas",
+    "skills": [
+      { "key": "react", "name": "React" },
+      { "key": "node", "name": "Node.js" },
+      { "key": "javascript", "name": "JavaScript" },
+      { "key": "java", "name": "Java" },
+      { "key": "python", "name": "Python" },
+      { "key": "sql", "name": "SQL" },
+      { "key": "mongodb", "name": "MongoDB" },
+      { "key": "html", "name": "HTML5" },
+      { "key": "css", "name": "CSS3" },
+      { "key": "tailwind", "name": "Tailwind CSS" },
+      { "key": "android", "name": "Android" },
+      { "key": "git", "name": "Git" }
+    ]
+  },
+  "services": {
+    "title": "O que eu faço",
+    "subtitle": "Meu foco é criar sua vitrine no mundo digital.",
+    "cards": [
+      {
+        "title": "Criação de Portfólios",
+        "description": "Desenvolvo sites de portfólio personalizados, responsivos e otimizados (SEO) para destacar seu trabalho e atrair clientes.",
+        "icon": "Brush"
+      },
+      {
+        "title": "Landing Pages de Alta Conversão",
+        "description": "Crio páginas de destino focadas em capturar leads e apresentar seu produto ou serviço da forma mais atrativa possível.",
+        "icon": "Target"
+      },
+      {
+        "title": "Automação de Deploy (CI/CD)",
+        "description": "Meu diferencial: configuro pipelines de integração contínua para que seu site seja atualizado automaticamente, com rapidez e segurança.",
+        "icon": "Rocket"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "subtitle": "Tem um projeto em mente ou quer bater um papo? Me envie uma mensagem!",
+    "form": {
+      "name": "Seu nome",
+      "email": "Seu e-mail",
+      "message": "Sua mensagem",
+      "send": "Enviar Mensagem",
+      "whatsapp_label": "Ou se preferir, me chame no WhatsApp:",
+      "success": "Mensagem enviada com sucesso! Responderei em breve.",
+      "error": "Ocorreu um erro ao enviar. Tente novamente."
+    }
+  },
+  "footer": {
+    "text": "Feito com 💖 por Georgia Marli. Todos os direitos reservados."
+  }
+}
